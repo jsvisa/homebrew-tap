@@ -1,6 +1,6 @@
 cask "lockkeeper" do
   version "1.3.3"
-  sha256 "cab8af809d10df11d781b6f6551fe4f7bb443300638d66c46f054944f6c3709b"
+  sha256 "f94b8698583702726ee19562de20840e9c5b9431887d321ea427733edf8a1300"
 
   url "https://github.com/jsvisa/homebrew-tap/raw/main/dist/LockKeeper-#{version}.zip"
   name "LockKeeper"
@@ -10,8 +10,11 @@ cask "lockkeeper" do
   app "LockKeeper.app"
 
   caveats <<~EOS
-    The app is ad-hoc signed. On first launch macOS may ask you to confirm it
-    (right-click → Open). LockKeeper keeps its own settings; to start it at
-    login, enable "Start at Login" in its settings window.
+    The app is ad-hoc signed (no Apple Developer ID), so macOS blocks the
+    first launch once. On macOS 15+ approve it in System Settings → Privacy &
+    Security → "Open Anyway"; on macOS 13-14 right-click the app → Open. Or:
+      xattr -d com.apple.quarantine /Applications/LockKeeper.app
+    LockKeeper keeps its own settings; to start it at login, enable
+    "Start at Login" in its settings window.
   EOS
 end
