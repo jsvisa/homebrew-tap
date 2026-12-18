@@ -1,6 +1,6 @@
 cask "lockkeeper" do
-  version "1.4.1"
-  sha256 "4b2f93327cddcc90a561338c61368328acf811d71df11945c1ae93719e47cffd"
+  version "1.4.2"
+  sha256 "07cd20fa21805c797929cfb1af4e7aaa6cccca13f38d9a457e9c3e427d29ae85"
 
   url "https://github.com/jsvisa/homebrew-tap/raw/main/dist/LockKeeper-#{version}.zip"
   name "LockKeeper"
